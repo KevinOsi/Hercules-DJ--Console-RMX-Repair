@@ -1,5 +1,5 @@
 image: 02-inside-bottom-view-with-weight-block.jpg
-title: Inside, bottom cover removed (rear panel jacks along the right edge)
+title: Inside, bottom cover removed (rear panel jacks along the right edge, front edge on the left)
 labels:
   - text: Weight block, 4 screws into plastic posts
     box: [512, 690, 905, 1545]
@@ -7,13 +7,17 @@ labels:
     points: [[585, 745], [800, 745], [585, 1480], [800, 1480]]
   - text: Jog wheel hubs (wheels mount on the other side)
     points: [[548, 380], [550, 1730]]
-  - text: Small daughterboards with one IC each - function unknown
+  - text: FRONT-MIC and FRONT-HEADPHONE jack boards (the black squares are foam pads, not chips)
     points: [[275, 135], [270, 1490]]
-  - text: Audio board (USB / audio I/O, rear jacks)
+  - text: Main board "DJ-CONSOLE RMX (MAIN)" - USB audio, codecs, rear jacks
     box: [1030, 330, 1560, 1950]
-  - text: Ribbon cables (where each one goes still to confirm)
-    points: [[1150, 330], [1090, 2080]]
-  - text: Front 1/4 in. jack boards, probably mic and headphones (1 screw each)
-    points: [[1345, 185], [1360, 2070]]
+  - text: Ribbon to TOP-HP board (main board J15, 10-way)
+    point: [1150, 330]
+  - text: Ribbon to top/controls board (main board J1 "CONTROLLER", 8-way)
+    point: [1090, 2080]
+  - text: TOP-HP board (headphone jack + B50K volume pot)
+    point: [1345, 185]
+  - text: TOP-MIC board (mic jack + B50K volume pot, 5-way cable to J4)
+    point: [1360, 2070]
   - text: Aluminium top cover side flange
     box: [70, 30, 190, 2150]

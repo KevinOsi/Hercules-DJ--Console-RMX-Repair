@@ -1,0 +1,25 @@
+image: 11-main-board-chips-closeup.jpg
+title: Main board close-up - USB, codec and op-amp section
+labels:
+  - text: TI TUSB3200AC - USB audio streaming controller (U2)
+    box: [1020, 360, 1240, 580]
+  - text: 6.000 MHz crystal (X1) for the TUSB3200
+    box: [1095, 685, 1305, 755]
+  - text: U4 - DIP-8 under paint, probably the I2C EEPROM holding the USB firmware
+    box: [880, 790, 1070, 975]
+  - text: Wolfson WM8770SIFT - 8-channel codec (U9)
+    box: [465, 1540, 740, 1815]
+  - text: Wolfson WM8716 - stereo DAC (U8)
+    box: [835, 1435, 975, 1580]
+  - text: MC33078 dual op-amps (marked 33078)
+    points: [[270, 1455], [1160, 1330], [1215, 1690], [1100, 2080], [250, 2010]]
+  - text: U3 - SOT-223 voltage regulator (marking to read)
+    box: [405, 415, 475, 505]
+  - text: 15 uH power inductor + U1 (DC-DC converter?)
+    box: [855, 15, 1080, 250]
+  - text: J1 "CONTROLLER" header (to the top/controls board)
+    box: [265, 80, 445, 195]
+  - text: J4 MIC-TOP (5-way) and J5 MIC-FRONT (3-way)
+    points: [[230, 660], [230, 1035]]
+  - text: USB-B socket
+    box: [1515, 260, 1666, 560]

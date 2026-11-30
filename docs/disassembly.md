@@ -27,7 +27,9 @@ Also: screws on the back panel ❓ and sides ❓. Pull all the knob and fader ca
 - **Weight block** (centre): 4 screws into plastic posts. It's just mass; remove it to reach the main board.
 - **Jog wheel hubs:** the wheels mount on the other side of the board.
 - **Audio board** (right, along the rear jacks): connected by ribbon cables. ❓ Pin counts and where each one goes.
-- **Front 1/4" jack boards:** 1 screw each.
+- **FRONT-MIC / FRONT-HEADPHONE boards** (left edge in this photo): the black squares on them are foam pads, not chips.
+- **TOP-HP / TOP-MIC boards** (corners, right): 1 screw each.
+- **Main board** (right): the black squares on its solder side are foam pads too.
 
 ![Weight block removed](../images/originals/03-inside-bottom-view-weight-block-removed.jpg)
 
@@ -36,6 +38,11 @@ Also: screws on the back panel ❓ and sides ❓. Pull all the knob and fader ca
 ![Top board](../images/annotated/04-top-board-component-side.jpg)
 
 The crossfader and all the other controls are on the top board (`DJ CONSOLE RMX-TOP`).
+
+![Top board, solder side](../images/originals/08-top-board-solder-side.jpg)
+
+## 4. Jog wheels (optional)
+Each jog wheel comes apart further: **4 Phillips self-tapping screws** hold the top dish to the hub, and the rubber-coated cap sits on top. You only need to do this to refinish or replace the top surface. Refit carefully: the slotted drum must run cleanly between the upright optical sensors.
 
 ## Screw map ❓
 
@@ -48,7 +55,8 @@ The crossfader and all the other controls are on the top board (`DJ CONSOLE RMX-
 | Small daughterboards (left edge) | ❓ | ❓ | |
 | Main board to base | ❓ | ❓ | |
 | Audio board | ❓ | ❓ | |
-| Front jack boards | 2 (1 each) | ❓ | Large, with washer |
+| TOP-HP / TOP-MIC boards | 2 (1 each) | ❓ | Large, with washer |
+| Jog wheel top dish | 4 per wheel | ❓ | Phillips pan-head, self-tapping |
 | **Through-screws with loose nuts** | 5 | ❓ | The nuts can fall into the case. Hold or tape them when you refit. |
 
 ## Reassembly gotchas

@@ -1,0 +1,30 @@
+image: 10-main-board-component-side.jpg
+title: Main board "DJ-CONSOLE RMX (MAIN)" (2008), component side, rear panel along the bottom
+labels:
+  - text: Wolfson WM8770 - 8-channel 24-bit codec (U9)
+    box: [1295, 520, 1415, 645]
+  - text: Wolfson WM8716 - stereo DAC (U8)
+    box: [1400, 675, 1470, 745]
+  - text: TI TUSB3200AC - USB audio streaming controller (U2), with 6.000 MHz crystal (X1)
+    box: [1850, 755, 1955, 875]
+    at: [1990, 760]
+  - text: U4 - 8-pin DIP, marked with paint (probably the firmware/USB descriptor EEPROM)
+    box: [1688, 695, 1748, 785]
+  - text: Rear outputs 3&4 (L/R), black jacks
+    points: [[375, 830], [550, 830]]
+  - text: Rear outputs 1&2 (L/R), black jacks
+    points: [[900, 830], [1070, 830]]
+  - text: Rear cream-coloured jacks (inputs?) - type to confirm
+    points: [[215, 1000], [727, 1000], [1258, 1000], [1598, 1000]]
+  - text: PHONO/LINE switches (CH 1&2, CH 3&4) and knurled turntable ground posts
+    points: [[1415, 1075], [1768, 1075], [1580, 1205], [1820, 1215]]
+  - text: USB-B socket
+    box: [1890, 975, 2005, 1115]
+  - text: J15 - 10-way header to TOP-HP board
+    box: [80, 365, 205, 475]
+  - text: J13 - 3-way to FRONT-HEADPHONE board
+    point: [345, 330]
+  - text: J5 - 3-way to FRONT-MIC board / J4 - 5-way to TOP-MIC board
+    points: [[1650, 290], [1810, 300]]
+  - text: J1 "CONTROLLER" - 8-way to the top/controls board
+    point: [2160, 380]
