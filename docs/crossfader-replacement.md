@@ -1,0 +1,52 @@
+# Crossfader replacement
+
+## Symptoms
+- The crossfader does nothing, or jumps around in your DJ software.
+- Values change when you tap the case.
+- The knob post has snapped off, or the fader feels gritty.
+
+## The part
+
+The original crossfader is an **Alps RS45-series dual slide potentiometer**:
+
+| Spec | Original | Alps RS45112A400G (replacement) |
+|---|---|---|
+| Body | 60 × 9 mm | 60 × 9 mm |
+| Travel | 45 mm | 45 mm |
+| Resistance | 2 × 10 kΩ linear (measured 10.5 kΩ) | 2 × 10 kΩ linear (1B) |
+| Lever | 4 mm × 1.2 mm flat metal, **15 mm** tall | 4 mm × 1.2 mm flat metal, **20 mm** tall |
+| Mounting | Snap-in plate, 2 legs | Snap-in plate, 2 legs |
+| Pins | 6 (4 + 2) | 6 (4 + 2) |
+| Rated life | about 15,000 cycles | 15,000 cycles |
+
+- **Where to buy (2026):** Mouser `688-RS45112A400G`. It's also on eBay, but buy only listings that say **A400G**. Generic "RS45112" listings may be the version without the mounting plate (`RS451121400A`).
+- **Closest exact match:** `RS45112A6A05` has the same 15 mm lever height as the original, but had a long lead time when this was written.
+- **Not recommended:** generic 60 mm Amazon faders. They seem to have a 3 + 3 pin layout and no snap-in plate.
+
+## Footprint and pinout
+
+![Crossfader footprint](../images/originals/05-crossfader-footprint-and-old-fader.jpg)
+
+```
+ 3  o                                             o 2   (wiper, gang A)  <- used
+         (ø2)                         (ø2)        o 1   (track end, gang A) <- used
+ 3' o                                             o 2'  (wiper, gang B)  unused
+                                                  o 1'  (track end, gang B) unused
+```
+Pin 3 (top left) is also used, as the other end of gang A's track.
+
+- Only one gang is used electrically. Measured on the old fader: pin 3 to pin 1 = 10.5 kΩ (full track), pin 3 to pin 2 = 4.7 kΩ at that slider position.
+- The two ø2 mm holes, about 32.5 mm apart, take the snap-in legs. Alps' drawing gives 55 mm between the two pin columns.
+
+![Pin sketch](../images/originals/07-old-crossfader-pin-resistance-sketch.jpg)
+
+## Procedure
+1. Open the unit and take out the top board. See [disassembly.md](disassembly.md).
+2. Desolder the 6 pins and 2 snap-in legs of the old fader from the back of the top board. Solder wick or a desoldering pump works; heat the legs well, they're thicker than the pins.
+3. Snap the new fader in from the component side. Check the 4-pin end goes to the 4-hole end.
+4. Solder all 6 pins and both legs. The legs carry the mechanical load, so solder them well.
+5. Before closing up: plug in USB and check the crossfader sweeps fully in the Hercules control panel or your DJ software.
+6. Reassemble. If it comes back with blinking LEDs and isn't recognized, see [troubleshooting.md](troubleshooting.md#blinking-leds-or-not-recognized-after-reassembly).
+
+## Knob
+The stock knob may not sit right on the taller 20 mm lever. A 3D-printed knob needs a slot about **4.1 × 1.3 mm** (the lever is 4.0 × 1.2 mm), deep enough to set the height you want. ❓ An STL will go in [`cad/`](../cad).

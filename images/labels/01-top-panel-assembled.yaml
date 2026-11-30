@@ -1,0 +1,17 @@
+image: 01-top-panel-assembled.jpg
+title: Top panel - 14 visible faceplate screws (Phillips)
+labels:
+  - text: Faceplate screws, corners (4)
+    points: [[85, 85], [2112, 80], [70, 1388], [2135, 1378]]
+  - text: Faceplate screws, top centre (2)
+    points: [[785, 128], [1415, 128]]
+  - text: Faceplate screws, beside Balance knob (2)
+    points: [[975, 315], [1222, 315]]
+  - text: Faceplate screws, below pitch faders (2)
+    points: [[75, 800], [2123, 795]]
+  - text: Faceplate screws, beside channel faders (2)
+    points: [[735, 912], [1470, 910]]
+  - text: Faceplate screws, bottom centre (2)
+    points: [[797, 1467], [1415, 1462]]
+  - text: Crossfader slot (knob missing in this photo)
+    box: [945, 1300, 1262, 1485]

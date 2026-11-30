@@ -1,0 +1,19 @@
+image: 02-inside-bottom-view-with-weight-block.jpg
+title: Inside, bottom cover removed (rear panel jacks along the right edge)
+labels:
+  - text: Weight block, 4 screws into plastic posts
+    box: [512, 690, 905, 1545]
+  - text: Weight block screws
+    points: [[585, 745], [800, 745], [585, 1480], [800, 1480]]
+  - text: Jog wheel hubs (wheels mount on the other side)
+    points: [[548, 380], [550, 1730]]
+  - text: Small daughterboards with one IC each - function unknown
+    points: [[275, 135], [270, 1490]]
+  - text: Audio board (USB / audio I/O, rear jacks)
+    box: [1030, 330, 1560, 1950]
+  - text: Ribbon cables (where each one goes still to confirm)
+    points: [[1150, 330], [1090, 2080]]
+  - text: Front 1/4 in. jack boards, probably mic and headphones (1 screw each)
+    points: [[1345, 185], [1360, 2070]]
+  - text: Aluminium top cover side flange
+    box: [70, 30, 190, 2150]

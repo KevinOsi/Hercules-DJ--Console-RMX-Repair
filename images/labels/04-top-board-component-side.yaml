@@ -1,0 +1,20 @@
+image: 04-top-board-component-side.jpg
+title: Top board "DJ CONSOLE RMX-TOP" (2008), component side, shown upside down
+labels:
+  - text: Crossfader footprint XFADER (Alps RS45 dual, replace with RS45112A400G)
+    box: [880, 238, 1275, 312]
+  - text: Main MCU - Etoms ET44M210Q (QFP-100, date code 0849)
+    box: [1378, 405, 1502, 582]
+    at: [1530, 600]
+  - text: Test points TP1 / TP2 beside the MCU
+    point: [1375, 362]
+  - text: Channel volume faders, marked 835C-10KB (Deck B / Main / Deck A)
+    points: [[812, 420], [1075, 420], [1338, 420]]
+  - text: Pitch faders (centre detent), part number unknown
+    points: [[168, 860], [2003, 860]]
+  - text: Optical jog sensors (IR LED + receiver, stand upright)
+    points: [[592, 580], [2000, 580]]
+  - text: Rotary pots x9 (EQ, gain, balance, cue mix), part number unknown
+    points: [[868, 1075], [1293, 1075], [1080, 1460]]
+  - text: Button contacts - gold pads for conductive rubber keys
+    points: [[157, 240], [240, 240]]
