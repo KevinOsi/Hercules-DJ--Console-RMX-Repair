@@ -50,5 +50,11 @@ Pin 3 (top left) is also used, as the other end of gang A's track.
 5. Before closing up: plug in USB and check the crossfader sweeps fully in the Hercules control panel or your DJ software.
 6. Reassemble. If it comes back with blinking LEDs and isn't recognized, see [troubleshooting.md](troubleshooting.md#blinking-leds-or-not-recognized-after-reassembly).
 
+## Result
+
+![Reassembled with the new crossfader](../images/originals/22-reassembled-with-new-crossfader.png)
+
+Reassembled with the new fader fitted. The bare 20 mm lever is visible in the crossfader slot, ready for a cap.
+
 ## Knob
 The stock knob may not sit right on the taller 20 mm lever. A printable cap is in [`cad/`](../cad): it matches the original 22.8 × 12 mm footprint, with a deeper slot for the 20 mm lever.
