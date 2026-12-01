@@ -1,0 +1,13 @@
+image: 37-jog-magnetic-caps-inside.png
+title: "Jog wheels - remove the magnetic caps from inside (bottom case off)"
+labels:
+  - text: "Magnetic drag caps - remove to reach the jog wheel's retaining clip"
+    colour: "#ff2d55"
+    points: [[240, 610], [980, 608]]
+    ring: 72
+    offset: [0, -110]
+  - text: "Slotted drag adjuster in the middle of each cap (in = more drag, out = less)"
+    colour: "#ffcc00"
+    points: [[240, 612], [980, 608]]
+    ring: 14
+    offset: [55, 40]

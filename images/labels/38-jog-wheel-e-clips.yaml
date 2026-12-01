@@ -1,0 +1,8 @@
+image: 38-jog-wheel-e-clips.png
+title: "Jog wheel retaining clips (one per wheel) - tiny and easy to lose"
+labels:
+  - text: "Retaining clips from the two jog wheel shafts"
+    colour: "#ff2d55"
+    points: [[420, 365], [727, 438]]
+    ring: 70
+    offset: [0, -115]

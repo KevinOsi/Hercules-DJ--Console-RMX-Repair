@@ -144,12 +144,27 @@ With the top board out, follow [crossfader-replacement.md](crossfader-replacemen
 ## Reassembly
 Reverse the steps: 8 → 1. Watch for the [gotchas](#reassembly-gotchas) below, and keep each screw type with its step (see the [screw map](#screw-map-)).
 
-## Jog wheels
+## Jog wheels (optional)
 
-> ❓ **To do:** jog wheel removal steps and photos (they come off from the inside; the photos in steps 4–6 already show them removed).
+You don't need to remove the jog wheels to replace the crossfader or take out the top board. Do this to clean them or refinish their tops. Do it with the bottom case off (steps 1–3); the main board can stay in.
 
-### Refinishing the jog wheel tops (optional)
-Each jog wheel comes apart further: **4 Phillips self-tapping screws** hold the top dish to the hub, and the rubber-coated cap sits on top. You only need to do this to refinish or replace the top surface. Refit carefully: the slotted drum must run cleanly between the upright optical sensors.
+![Jog wheel magnetic caps](../images/annotated/37-jog-magnetic-caps-inside.png)
+
+1. **Remove the magnetic drag cap** under each jog wheel (red, 1). It's the round black cap with a slotted adjuster in the middle (yellow, 2). The slot is the drag adjustment you can reach through the bottom case.
+2. **Pull out the retaining clip** from the groove near the tip of the jog wheel's shaft. Work it out carefully with a small flat screwdriver or pick, and cover it with a finger, because these clips like to fly.
+3. **The jog wheel drops out** through the top.
+
+![Retaining clips](../images/annotated/38-jog-wheel-e-clips.png)
+
+![Jog wheel underside, with shaft](../images/originals/17-jog-wheel-underside-slotted-drum.jpg)
+
+**Refitting:** drop the wheel back in, push the clip fully into the shaft groove, then refit the magnetic cap. Spin the wheel by hand: the slotted drum must pass cleanly between the upright optical sensors without rubbing.
+
+### Taking the jog wheel apart (optional)
+
+![Jog wheel top removed](../images/originals/18-jog-wheel-cap-removed.jpg)
+
+Once it's out, each jog wheel comes apart further: **4 Phillips self-tapping screws** hold the top dish to the hub, and the rubber-coated cap sits on top. You only need to do this to refinish or replace the top surface. Refit carefully: the slotted drum must run cleanly between the upright optical sensors.
 
 ## Screw map ❓
 
@@ -171,7 +186,8 @@ Each jog wheel comes apart further: **4 Phillips self-tapping screws** hold the 
 | Ground post | 1 nut | Hex nut | Holds the ground wire's ring lug. Step 6 |
 | **Top board to plastic top housing** | about 18 (count from photo 20, verify) | **Phillips pan-head, self-tapping, 8.1 mm long**; diameter ❓ | Silver. See photo 20 |
 | TOP-HP / TOP-MIC boards | 2 (1 each) | Round-head self-tapping **with extended shoulder** | Step 5. A loose plastic piece over each board falls out |
-| Jog wheel top dish | 4 per wheel | ❓ | Phillips pan-head, self-tapping |
+| Jog wheel top dish | 4 per wheel | Phillips pan-head, self-tapping | Jog wheel section |
+| Jog wheel retaining clip | 1 per wheel | Retaining clip on the shaft | Under the magnetic cap |
 | **Loose hex nuts** | 3 found (the 2010 forum post mentions 5) ❓ | Hex nuts | The nuts sit in **star-shaped bosses** in the plastic top housing (photos 20 and 21). The centre faceplate machine screws thread into them. They can fall out, so hold or tape them when you refit. |
 
 ## Reassembly gotchas

@@ -45,7 +45,7 @@ Pin 3 (top left) is also used, as the other end of gang A's track.
 > ✅ Done on a real unit (Nov 2026): fitted, reassembled and working, with no software changes needed.
 1. Open the unit and take out the top board. See [disassembly.md](disassembly.md).
 2. Desolder the 6 pins and 2 snap-in legs of the old fader from the back of the top board. Solder wick or a desoldering pump works; heat the legs well, they're thicker than the pins.
-3. Snap the new fader in from the component side. Check the 4-pin end goes to the 4-hole end.
+3. Snap the new fader in from the component side. Check the 4-pin end goes to the 4-hole end. On the tested unit it was a **direct snap-in replacement**: the legs, pins and body lined up identically with the original.
 4. Solder all 6 pins and both legs. The legs carry the mechanical load, so solder them well.
 5. Before closing up: plug in USB and check the crossfader sweeps fully in the Hercules control panel or your DJ software.
 6. Reassemble. If it comes back with blinking LEDs and isn't recognized, see [troubleshooting.md](troubleshooting.md#blinking-leds-or-not-recognized-after-reassembly).
