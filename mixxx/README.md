@@ -7,7 +7,9 @@ A rewritten Mixxx mapping for the DJ Console RMX: every button mapped, plus **LE
 | [`Hercules DJ Console RMX (Custom).midi.xml`](Hercules%20DJ%20Console%20RMX%20(Custom).midi.xml) | Routes every MIDI message from the RMX to the script |
 | [`Hercules-DJ-Console-RMX-custom.js`](Hercules-DJ-Console-RMX-custom.js) | All the behaviour and LED feedback. The button layout is also written at the top of this file. |
 
-> **Status:** the script was tested against a simulated Mixxx engine (no errors, correct controls and LED messages). It still needs a full check on real hardware. If something misbehaves, please open an issue with the button and what it did.
+> **Status:** ✅ tested on a real RMX with Mixxx 2.5.6 (Nov 2026): the mapping and LED feedback work. If something misbehaves on yours, please open an issue with the button and what it did.
+>
+> **Licence:** MIT (see [LICENSE](../LICENSE)), so it can be reused in other mappings or offered to Mixxx.
 
 ## Why a new mapping?
 

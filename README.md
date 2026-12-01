@@ -37,5 +37,5 @@ Work in progress. Items marked **❓** still need identifying. If you have an RM
 
 ## Licence
 
-Text and photos: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Code in `tools/`: MIT. See [LICENSE](LICENSE).
+Text and photos: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Code in `tools/` and `mixxx/`: MIT. See [LICENSE](LICENSE).
 Hercules and DJ Console RMX are trademarks of Guillemot Corporation. This project is not affiliated with Hercules.

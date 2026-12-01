@@ -1,5 +1,7 @@
 /**
  * Hercules DJ Console RMX - custom Mixxx mapping (written for Mixxx 2.5)
+ * https://github.com/KevinOsi/Hercules-DJ--Console-RMX-Repair
+ * SPDX-License-Identifier: MIT
  *
  * Everything (inputs AND LED feedback) is handled here; the XML only routes
  * MIDI messages to these functions.
