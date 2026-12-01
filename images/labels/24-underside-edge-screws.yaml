@@ -1,17 +1,28 @@
 image: 24-underside-edge-screws.png
-title: "Step 2 - underside: 3 short machine screws along the aluminium top plate's lip"
+title: "Step 2 - underside (the right-hand foot and 3rd lip screw are just out of frame)"
 labels:
-  - text: "REMOVE: 3 short countersunk machine screws through the aluminium plate's lip into the bottom case (shown backed out)"
+  - text: "REMOVE: 3 short silver countersunk MACHINE screws through the aluminium plate's lip into the bottom case"
     colour: "#ff2d55"
-    points: [[138, 625], [690, 610], [1122, 605]]
-    ring: 22
-    offset: [0, -55]
-  - text: "REMOVE: 2 short self-tapping screws near the label (into plastic posts)"
-    colour: "#ffcc00"
+    points: [[125, 668], [683, 668]]
+    ring: 20
+    offset: [0, 55]
+  - text: "3rd lip screw - just out of frame to the right"
+    colour: "#ff2d55"
+    arrows: [[[1050, 672], [1205, 672]]]
+  - text: "REMOVE: 2 short black SELF-TAPPING screws beside the label (into plastic posts)"
+    colour: "#ff8a00"
     points: [[521, 272], [810, 269]]
     ring: 22
     offset: [0, -55]
-  - text: "Feet on this edge removed to reach the screws"
+  - text: "Foot location (remove the foot to reach the lip screws)"
+    colour: "#7cff4f"
+    points: [[133, 606]]
+    ring: 22
+    offset: [0, -55]
+  - text: "Other foot - just out of frame to the right"
+    colour: "#7cff4f"
+    arrows: [[[1070, 560], [1205, 595]]]
+  - text: "Jog wheel magnetic drag adjustment access (probably) - leave alone"
     colour: "#00e5ff"
     points: [[290, 457], [1063, 450]]
     ring: 22

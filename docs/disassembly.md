@@ -41,10 +41,12 @@ Turn the unit over.
 ![Underside, edge screws](../images/annotated/24-underside-edge-screws.png)
 
 1. **Remove the 2 feet** on the edge where the aluminium top plate wraps underneath. They're in the way of the screws.
-2. **Remove the 3 short countersunk machine screws** that go through the aluminium plate's lip into the black bottom case (red).
+2. **Remove the 3 short silver countersunk machine screws** that go through the aluminium plate's lip into the black bottom case (red). The 3rd is at the far right end; photo 25 shows all three.
 3. **Remove the 2 short self-tapping screws** beside the "MADE IN CHINA" label (yellow). These are wide-thread screws into plastic posts, not machine screws. They look like the step 3 side screws, so bag them separately.
 
 ![Underside, screws out](../images/annotated/25-underside-centre-screws.png)
+
+The two large round holes (blue, 4) are **not** screw holes. They line up with the jog wheels and appear to give access to the **jog wheel magnetic drag adjustment** ❓ (to be confirmed once the jog assembly is out). Leave them alone for disassembly.
 
 ## Step 3: sides, 3 black screws each, then lift the bottom case off
 

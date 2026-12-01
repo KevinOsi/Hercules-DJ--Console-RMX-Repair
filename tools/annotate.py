@@ -27,6 +27,8 @@ Label file format (coordinates are pixels in the ORIGINAL photo):
         points: [[85, 85], [2112, 80]]  # several markers, one legend number
         ring: 22                        # optional: circle each point and put the number beside it
         offset: [0, -60]                # optional: where the number goes relative to the point
+      - text: Third screw, just out of frame
+        arrows: [[[1100, 660], [1200, 660]]]  # optional: arrow from -> to (numbered at the start)
 """
 import sys
 from pathlib import Path
@@ -114,6 +116,17 @@ def render(label_file):
                 marker(draw, (p[0] + dx * (1 if "offset" not in lab else scale), p[1] + dy * (1 if "offset" not in lab else scale)), i, r, colour, f_mark)
             else:
                 marker(draw, p, i, r, colour, f_mark)
+        for a in lab.get("arrows", []):
+            # arrow from (x1, y1) to (x2, y2), e.g. pointing at something just out of frame
+            (x1, y1), (x2, y2) = a
+            draw.line([x1, y1, x2, y2], fill=colour, width=lw)
+            ang = __import__("math").atan2(y2 - y1, x2 - x1)
+            hl = 28 * scale
+            m = __import__("math")
+            draw.polygon([(x2, y2),
+                          (x2 - hl * m.cos(ang - 0.45), y2 - hl * m.sin(ang - 0.45)),
+                          (x2 - hl * m.cos(ang + 0.45), y2 - hl * m.sin(ang + 0.45))], fill=colour)
+            marker(draw, (x1, y1), i, r, colour, f_mark)
         legend.append((i, colour, lab["text"]))
 
     # legend panel underneath, so no part of the photo is covered by text
