@@ -41,6 +41,8 @@ Pin 3 (top left) is also used, as the other end of gang A's track.
 ![Pin sketch](../images/originals/07-old-crossfader-pin-resistance-sketch.jpg)
 
 ## Procedure
+
+> ✅ Done on a real unit (Nov 2026): fitted, reassembled and working, with no software changes needed.
 1. Open the unit and take out the top board. See [disassembly.md](disassembly.md).
 2. Desolder the 6 pins and 2 snap-in legs of the old fader from the back of the top board. Solder wick or a desoldering pump works; heat the legs well, they're thicker than the pins.
 3. Snap the new fader in from the component side. Check the 4-pin end goes to the 4-hole end.

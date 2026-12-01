@@ -12,7 +12,7 @@ If your **crossfader is dead, jumpy, scratchy, or the knob post has snapped off*
 |---|---|
 | **Original** | Alps 60 mm dual slide pot, 10 kΩ linear, 45 mm travel, 4 mm flat metal lever (15 mm tall), snap-in mounting plate |
 | **Replacement** | **Alps RS45112A400G** (Mouser `688-RS45112A400G`, about CA$9 / US$6) |
-| **Fit** | Exact drop-in: the snap-in legs, the 6 pins and the body all match. Verified on a real unit. |
+| **Fit** | Exact drop-in: the snap-in legs, the 6 pins and the body all match. **Tested on a real unit (Nov 2026): installed, reassembled and working.** |
 | **Only difference** | Its lever is 20 mm tall instead of 15 mm. Use a deeper knob or a 3D-printed one. |
 
 Full procedure: [docs/crossfader-replacement.md](docs/crossfader-replacement.md)
