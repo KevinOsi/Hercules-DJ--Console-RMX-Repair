@@ -141,8 +141,14 @@ The crossfader and all the other controls are on this board (`DJ CONSOLE RMX-TOP
 
 With the top board out, follow [crossfader-replacement.md](crossfader-replacement.md): desolder the old fader from the back of the board, snap in the **Alps RS45112A400G**, and solder it in.
 
+## Step 9 (optional): separate the faceplate from the plastic housing
+
+Once the main board, the top board and the jog wheels are all out, this is the ideal time to remove the **8 remaining faceplate screws**: the 4 medium machine screws (blue in step 1) and the 4 self-tappers (yellow). Everything is open, so you can catch the **hex nuts** on the inside as the machine screws come out. Do this only for a full strip-down or for cleaning the faceplate.
+
+When reassembling, **refit the faceplate before the top board** (see the tip in step 7).
+
 ## Reassembly
-Reverse the steps: 8 → 1. Watch for the [gotchas](#reassembly-gotchas) below, and keep each screw type with its step (see the [screw map](#screw-map-)).
+Reverse the steps: 9 → 1. Watch for the [gotchas](#reassembly-gotchas) below, and keep each screw type with its step (see the [screw map](#screw-map-)).
 
 ## Jog wheels (optional)
 
@@ -166,7 +172,7 @@ You don't need to remove the jog wheels to replace the crossfader or take out th
 
 Once it's out, each jog wheel comes apart further: **4 Phillips self-tapping screws** hold the top dish to the hub, and the rubber-coated cap sits on top. You only need to do this to refinish or replace the top surface. Refit carefully: the slotted drum must run cleanly between the upright optical sensors.
 
-## Screw map ❓
+## Screw map
 
 | Location | Count | Size / type | Notes |
 |---|---|---|---|
@@ -188,7 +194,7 @@ Once it's out, each jog wheel comes apart further: **4 Phillips self-tapping scr
 | TOP-HP / TOP-MIC boards | 2 (1 each) | Round-head self-tapping **with extended shoulder** | Step 5. A loose plastic piece over each board falls out |
 | Jog wheel top dish | 4 per wheel | Phillips pan-head, self-tapping | Jog wheel section |
 | Jog wheel retaining clip | 1 per wheel | Retaining clip on the shaft | Under the magnetic cap |
-| **Loose hex nuts** | 3 found (the 2010 forum post mentions 5) ❓ | Hex nuts | The nuts sit in **star-shaped bosses** in the plastic top housing (photos 20 and 21). The centre faceplate machine screws thread into them. They can fall out, so hold or tape them when you refit. |
+| **Hex nuts** | 3 loose | Hex nuts | **1** holds the ground wire's ring lug on the ground post (step 6). The others sit in **star-shaped bosses** in the plastic top housing and hold the faceplate's centre machine screws (step 9). They fall out easily, so hold or tape them when you refit. |
 
 ## Reassembly gotchas
 - **Jog sensors stand upright** from the top board and bend easily. Check each jog wheel's slotted drum passes cleanly between the IR LED and the receiver.

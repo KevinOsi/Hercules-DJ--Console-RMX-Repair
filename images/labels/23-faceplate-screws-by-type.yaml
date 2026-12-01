@@ -10,6 +10,6 @@ labels:
   - text: "Short countersunk machine screws (3 in total, 2 shown) - aluminium plate lip into the bottom case, step 2"
     colour: "#d36bff"
     points: [[748, 282], [790, 312]]
-  - text: "3 hex nuts - which screws they belong to is still to confirm"
+  - text: "3 hex nuts - 1 for the ground-post lug (step 6), the rest hold the faceplate machine screws (step 9)"
     colour: "#7cff4f"
     points: [[920, 475], [945, 507], [990, 512]]
