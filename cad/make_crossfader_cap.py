@@ -7,8 +7,8 @@ change one and re-run:
     python3 cad/make_crossfader_cap.py             # writes cad/crossfader-cap.stl
     python3 cad/make_crossfader_cap.py --clearance 2.0 --slot-w 4.2
 
-The cap is modelled sitting the right way up (z = 0 is its underside). Print it
-upside down, top face on the bed, so the lever slot opens upwards and needs no supports.
+The cap is modelled sitting the right way up (z = 0 is its underside, the widest face).
+Print it standing on that base; the slot needs no supports.
 
 Coordinate system: X = direction of crossfader travel, Y = across the slot (the
 cap's long axis), Z = up.
@@ -23,8 +23,8 @@ import numpy as np
 P = dict(
     # Original RMX fader cap, measured with calipers
     length=22.8,       # Y, across the fader slot (original: 22.78)
-    top_w=12.0,        # X, width of the finger surface (original: 12.04)
-    base_w=8.5,        # X, width at the underside (sides taper like the original)
+    base_w=12.0,       # X, width at the underside - widest point (original: 12.04)
+    top_w=8.5,         # X, width of the finger surface (sides taper inwards like the original)
     # Lever geometry: Alps RS**1 lever type 4, L1 = 20 mm
     lever_exposed=15.0,  # how far the lever tip stands above the faceplate (measured)
     clearance=1.5,       # gap between cap underside and faceplate
