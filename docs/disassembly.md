@@ -5,6 +5,8 @@
 > **Bag the screws by location.** They're different sizes, and a long screw in the wrong hole can crack the plastic or the faceplate.
 
 ## Overview
+> **Get the bottom case off first, and leave the faceplate's centre screws alone.** Several faceplate screws thread into loose nuts on the inside, and those nuts drop out and get lost when their screws are undone. With the bottom case off you get full access to everything without touching them.
+
 To open the unit: **6 edge screws** on the faceplate, **3 + 2 screws** on the underside, and **3 black screws on each side**. The 8 centre faceplate screws stay in.
 
 ### Hercules' official procedure
@@ -38,15 +40,19 @@ The jog wheels don't need any faceplate screws removed: they come off from the i
 
 Turn the unit over.
 
-![Underside, edge screws](../images/annotated/24-underside-edge-screws.png)
+![Underside: all screw and foot locations](../images/annotated/25-underside-centre-screws.png)
 
 1. **Remove the 2 feet** on the edge where the aluminium top plate wraps underneath. They're in the way of the screws.
 2. **Remove the 3 short silver countersunk machine screws** that go through the aluminium plate's lip into the black bottom case (red). The 3rd is at the far right end; photo 25 shows all three.
-3. **Remove the 2 short self-tapping screws** beside the "MADE IN CHINA" label (yellow). These are wide-thread screws into plastic posts, not machine screws. They look like the step 3 side screws, so bag them separately.
+3. **Remove the 2 short self-tapping screws** beside the "MADE IN CHINA" label (orange). These are wide-thread screws into plastic posts, not machine screws. They look like the step 3 side screws, so bag them separately.
 
-![Underside, screws out](../images/annotated/25-underside-centre-screws.png)
+The two large round holes (blue, 4) are **not** screws: they give access to the **jog wheel magnetic drag adjusters**. Leave them alone. Turning them doesn't release the jog wheels. See [troubleshooting](troubleshooting.md#jog-wheel-feels-too-loose-or-too-stiff).
 
-The two large round holes (blue, 4) are **not** screw holes. They line up with the jog wheels and appear to give access to the **jog wheel magnetic drag adjustment** ❓ (to be confirmed once the jog assembly is out). Leave them alone for disassembly.
+The same underside with the screws backed out:
+
+![Underside, screws backed out](../images/annotated/24-underside-edge-screws.png)
+
+
 
 ## Step 3: sides, 3 black screws each, then lift the bottom case off
 

@@ -1,5 +1,5 @@
 image: 25-underside-centre-screws.png
-title: "Step 2 - underside with the screws out"
+title: "Step 2 - underside: every screw and foot to remove"
 labels:
   - text: "Holes for the 3 short silver machine screws in the aluminium plate's lip"
     colour: "#ff2d55"
@@ -16,7 +16,7 @@ labels:
     points: [[133, 733], [1168, 752]]
     ring: 22
     offset: [0, -55]
-  - text: "Jog wheel magnetic drag adjustment access (probably)"
+  - text: "Jog wheel magnetic drag adjusters (in = more drag, out = less) - not needed for disassembly"
     colour: "#00e5ff"
     points: [[275, 577], [1027, 590]]
     ring: 20

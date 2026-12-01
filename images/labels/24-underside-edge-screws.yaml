@@ -22,7 +22,7 @@ labels:
   - text: "Other foot - just out of frame to the right"
     colour: "#7cff4f"
     arrows: [[[1070, 560], [1205, 595]]]
-  - text: "Jog wheel magnetic drag adjustment access (probably) - leave alone"
+  - text: "Jog wheel magnetic drag adjusters - not screws, leave alone"
     colour: "#00e5ff"
     points: [[290, 457], [1063, 450]]
     ring: 22

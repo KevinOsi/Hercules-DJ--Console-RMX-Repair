@@ -10,6 +10,11 @@ The jog wheels are optical encoders: a slotted drum spins between an IR LED and 
 3. Check the sensors haven't been bent so the drum rubs or misses the gap. This is easy to do while the board is out of the case.
 4. Clean the gap with compressed air. Don't wipe the sensor faces with anything abrasive.
 
+## Jog wheel feels too loose or too stiff
+Each jog wheel has a **magnetic drag adjuster**, reached through a round hole in the bottom case under each wheel (see [disassembly step 2](disassembly.md#step-2-underside-3-edge-screws-and-2-centre-screws), blue marks). Screwing it **in** moves the magnet closer to the jog assembly (more drag); screwing it **out** moves it away (less drag).
+- In practice the difference is slight, and normally no adjustment is needed.
+- You can adjust it with the case on. Backing it out does **not** loosen or release the jog wheel.
+
 ## Sticky or worn jog wheel tops
 The jog wheel caps are plastic discs with a **soft-touch rubberised coating**, which breaks down over the years and goes tacky or rubs off.
 
