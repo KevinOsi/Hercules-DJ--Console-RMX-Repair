@@ -1,0 +1,13 @@
+image: 31-main-board-keyhole-screw.png
+title: "Step 6 - the keyhole-cutout screw (shown removed) and a board screw"
+labels:
+  - text: "Keyhole cutout - its screw (lying beside it) must come out too"
+    colour: "#ff2d55"
+    points: [[538, 455]]
+    ring: 45
+    offset: [0, 95]
+  - text: "One of the 4 board screws (8 mm self-tapping)"
+    colour: "#ffcc00"
+    points: [[818, 662]]
+    ring: 40
+    offset: [0, 90]

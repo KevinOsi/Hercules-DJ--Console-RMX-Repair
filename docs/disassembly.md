@@ -65,20 +65,47 @@ The same underside with the screws backed out:
 > ⚠️ **Don't mix these up with the 2 centre underside screws from step 2.** They're a similar size and also black, but those are self-tapping (wide thread, into plastic) and these are machine screws (fine thread). A self-tapper forced into a machine-screw hole, or the reverse, will strip it. Bag them separately.
 2. **Lift the black metal bottom case at the back.** The tabs at the front release as it comes up; don't pull it straight off.
 
-## Step 4: inside (bottom case off)
+## Step 4: weight block
 
-![Inside](../images/annotated/02-inside-bottom-view-with-weight-block.jpg)
+![Inside, bottom case off](../images/annotated/28-inside-weight-block-and-boards.png)
 
-- **Weight block** (centre): 4 screws into plastic posts. It's just mass; remove it to reach the main board.
-- **Jog wheel hubs:** the wheels mount on the other side of the board.
-- **Audio board** (right, along the rear jacks): connected by ribbon cables. ❓ Pin counts and where each one goes.
-- **FRONT-MIC / FRONT-HEADPHONE boards** (left edge in this photo): the black squares on them are foam pads, not chips.
-- **TOP-HP / TOP-MIC boards** (corners, right): 1 screw each.
-- **Main board** (right): the black squares on its solder side are foam pads too.
+*(In this photo the jog wheels are already out. Their removal will be its own section; see [Jog wheels](#jog-wheels).)*
 
-![Weight block removed](../images/originals/03-inside-bottom-view-weight-block-removed.jpg)
+The black metal block in the middle is just a weight: it makes the console heavier and more rigid. It covers the main board, so it has to come off.
 
-## Step 5: top board out
+1. **Remove the 4 screws** (orange, 1). They go into plastic posts.
+2. Lift the block out.
+
+![Weight block removed](../images/originals/29-inside-weight-block-removed.png)
+
+## Step 5: front MIC and HEADPHONE jack boards
+
+1. **Unplug the 3-way cable** on each board (green, 3).
+2. **Remove 2 screws from each board** (green, 2). These are the common **8 mm pan-head self-tapping screws** used throughout the unit.
+3. Lift both boards out.
+
+![The common 8 mm self-tapping screw](../images/originals/30-common-8mm-self-tapping-screw.png)
+![Front jack boards removed](../images/originals/14-front-mic-and-headphone-boards.jpg)
+
+## Step 6: main (rear) board and rear panel
+
+The main board and the rear jack panel come out together.
+
+1. **Unplug every cable** going to the main board: both ribbons and all the white plugs (blue, 6).
+2. **Disconnect the ground wire:** undo the nut on the turntable ground post and slide the red wire's ring lug off (purple, 7; photo 33).
+3. **Remove the 4 board screws** (red, 4; 8 mm self-tapping).
+4. **Remove the 5th screw in the keyhole cutout** at the board's top edge (red, 5; photo 31). It's easy to miss.
+5. **On the outside of the rear panel, remove the 4 black round-head screws** between the jack groups (photo 32).
+6. **Slide the board and panel upwards.** It comes out easily; if it needs force, something is still attached.
+
+![Keyhole screw](../images/annotated/31-main-board-keyhole-screw.png)
+![Ground post](../images/annotated/33-ground-post-lug.png)
+![Rear panel screws](../images/annotated/32-rear-panel-jacks-and-screws.png)
+![Rear panel black screws](../images/originals/34-rear-panel-black-screws.png)
+
+![Main board solder side](../images/originals/13-main-board-solder-side.jpg)
+
+## Step 7: top board out
 
 ![Top board](../images/annotated/04-top-board-component-side.jpg)
 
@@ -86,7 +113,11 @@ The crossfader and all the other controls are on the top board (`DJ CONSOLE RMX-
 
 ![Top board, solder side](../images/originals/08-top-board-solder-side.jpg)
 
-## Jog wheels (optional)
+## Jog wheels
+
+> ❓ **To do:** jog wheel removal steps and photos (they come off from the inside; the photos in steps 4–6 already show them removed).
+
+### Refinishing the jog wheel tops (optional)
 Each jog wheel comes apart further: **4 Phillips self-tapping screws** hold the top dish to the hub, and the rubber-coated cap sits on top. You only need to do this to refinish or replace the top surface. Refit carefully: the slotted drum must run cleanly between the upright optical sensors.
 
 ## Top board and top housing
@@ -111,11 +142,12 @@ The top board screws into the black plastic top housing, which sits under the al
 | Feet | 4 | ❓ | 2 removed in step 2 |
 | Back panel | ❓ | ❓ | |
 | Sides | ❓ | ❓ | |
-| Weight block | 4 | ❓ | Into plastic posts |
-| Small daughterboards (left edge) | ❓ | ❓ | |
+| Weight block | 4 | ❓ self-tapping | Into plastic posts. Step 4 |
+| Front MIC/HEADPHONE boards | 4 (2 each) | 8 mm pan-head self-tapping | Step 5 |
+| Main board | 5 (4 + 1 in the keyhole cutout) | 8 mm pan-head self-tapping | Step 6 |
+| Rear panel, outside | 4 | Black round-head | Step 6 |
+| Ground post | 1 nut | Hex nut | Holds the ground wire's ring lug. Step 6 |
 | **Top board to plastic top housing** | about 18 (count from photo 20, verify) | **Phillips pan-head, self-tapping, 8.1 mm long**; diameter ❓ | Silver. See photo 20 |
-| Main board to base | ❓ | ❓ | |
-| Audio board | ❓ | ❓ | |
 | TOP-HP / TOP-MIC boards | 2 (1 each) | ❓ | Large, with washer |
 | Jog wheel top dish | 4 per wheel | ❓ | Phillips pan-head, self-tapping |
 | **Loose hex nuts** | 3 found (the 2010 forum post mentions 5) ❓ | Hex nuts | The nuts sit in **star-shaped bosses** in the plastic top housing (photos 20 and 21). The centre faceplate machine screws thread into them. They can fall out, so hold or tape them when you refit. |

@@ -68,10 +68,22 @@ All boards carry the PCB maker's UL mark `XH-101`, `94V-0`, `E222151`, date code
 | J15 "TO HEADPHONE MINI-BOARD-TOP" | 10 (2×5) | TOP-HP board, ribbon |
 
 ### Rear panel
-- **Black jacks ×4:** OUTPUT 1&2 (L/R) and OUTPUT 3&4 (L/R), per the silkscreen. ❓ Jack type.
-- **Cream jacks ×4:** probably inputs CH 1&2 / CH 3&4. ❓ Type.
-- **PHONO/LINE slide switches** SW1 (CH 1&2) and SW2 (CH 3&4), each with a **knurled turntable ground post**.
-- **USB-B** socket.
+
+![Rear panel](../images/annotated/32-rear-panel-jacks-and-screws.png)
+
+From left to right as printed on the panel:
+
+| Connector | Type | Board part |
+|---|---|---|
+| Output 3-4 | RCA pair | Cream dual-RCA jack |
+| Output 3-4 / +4dBu | 2 × 1/4" jacks | Black jacks |
+| Output 1-2 | RCA pair | Cream dual-RCA jack |
+| Output 1-2 / +4dBu | 2 × 1/4" jacks | Black jacks |
+| Input 3-4 | RCA pair + **Line-Phono** switch + **Ground** post | Cream dual-RCA jack, SW2 |
+| Input 1-2 | RCA pair + **Line-Phono** switch + **Ground** post | Cream dual-RCA jack, SW1 |
+| USB | USB-B | |
+
+The red ground wire inside runs from the main board to one of the knurled ground posts, held by a nut and ring lug.
 
 ![Main board outputs section](../images/originals/12-main-board-outputs-headphone-section.jpg)
 ![Main board solder side](../images/originals/13-main-board-solder-side.jpg)

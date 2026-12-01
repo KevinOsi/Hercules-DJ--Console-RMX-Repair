@@ -1,0 +1,8 @@
+image: 33-ground-post-lug.png
+title: "Step 6 - ground wire: undo the nut and slide the ring lug off the ground post"
+labels:
+  - text: "Nut and ring lug on the turntable ground post (red wire to the main board)"
+    colour: "#ff2d55"
+    points: [[560, 385]]
+    ring: 60
+    offset: [0, -110]

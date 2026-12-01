@@ -1,0 +1,36 @@
+image: 28-inside-weight-block-and-boards.png
+title: "Steps 4-6 - inside, bottom case off (jog wheels already removed in this photo)"
+labels:
+  - text: "Step 4: weight block - 4 screws into plastic posts (shown lying on the block)"
+    colour: "#ff8a00"
+    points: [[462, 492], [822, 492], [462, 600], [825, 598]]
+    ring: 18
+    offset: [0, -45]
+  - text: "Step 5: front MIC and HEADPHONE boards - 2 x 8 mm self-tapping screws each"
+    colour: "#7cff4f"
+    points: [[165, 772], [453, 772], [833, 772], [1135, 772]]
+    ring: 18
+    offset: [0, -45]
+  - text: "Step 5: unplug the front boards' 3-way cables"
+    colour: "#7cff4f"
+    points: [[405, 685], [845, 685]]
+    ring: 22
+    offset: [50, 0]
+  - text: "Step 6: main (rear) board - 4 x 8 mm self-tapping screws"
+    colour: "#ff2d55"
+    points: [[280, 148], [690, 190], [500, 325], [1005, 135]]
+    ring: 18
+    offset: [0, 45]
+  - text: "Step 6: 5th screw in the keyhole cutout at the board's top edge"
+    colour: "#ff2d55"
+    points: [[613, 128]]
+    ring: 20
+    offset: [0, 50]
+  - text: "Step 6: unplug every cable to the main board (ribbons and white plugs)"
+    colour: "#00e5ff"
+    points: [[328, 382], [398, 385], [838, 402], [893, 402], [1040, 350]]
+    ring: 22
+    offset: [0, 50]
+  - text: "Step 6: ground wire - undo the nut on the ground post (see photo 33)"
+    colour: "#d36bff"
+    arrows: [[[1130, 75], [1035, 165]]]
