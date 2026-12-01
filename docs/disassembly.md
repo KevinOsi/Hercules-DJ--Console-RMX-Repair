@@ -4,7 +4,10 @@
 
 > **Bag the screws by location.** They're different sizes, and a long screw in the wrong hole can crack the plastic or the faceplate.
 
-## Overview (Hercules' official procedure)
+## Overview
+Only **6 screws** need to come out to open the unit (step 1). Everything else is released from the inside.
+
+### Hercules' official procedure
 Hercules' own two-page guide (2010; the original PDF links are dead) says:
 1. Remove the screws on the **top, back and sides**.
 2. Lift the aluminium top cover off.
@@ -12,13 +15,25 @@ Hercules' own two-page guide (2010; the original PDF links are dead) says:
 
 Screenshots of those pages survive in the VirtualDJ forum thread [Opening a hercules RMX](https://www.virtualdj.com/forums/130379/General_Discussion/Opening_a_hercules_RMX.html).
 
-## 1. Top panel screws
+## 1. Remove the 6 edge screws (and only those)
 
-![Top panel screws](../images/annotated/01-top-panel-assembled.jpg)
+![Faceplate screws](../images/annotated/01-top-panel-assembled.jpg)
 
-There are **14 visible Phillips screws** on the faceplate. Sizes ❓
+The faceplate has **14 screws**, but you only remove **6**:
 
-Also: screws on the back panel ❓ and sides ❓. Pull all the knob and fader caps off first; they're push-fit.
+| Colour | Screws | Action |
+|---|---|---|
+| 🔴 Red (1) | **6 long countersunk machine screws**: 3 down each edge (top corner, below the pitch fader, bottom corner) | **Remove.** These hold the bottom (back) plate on. |
+| 🔵 Blue (2) | 4 medium countersunk machine screws, top and bottom centre | **Leave in.** They thread into nuts on the black plastic top housing. |
+| 🟡 Yellow (3) | 4 wide-thread self-tapping screws, centre (beside Balance and beside the channel faders) | **Leave in.** They go straight into the plastic. |
+
+The jog wheels don't need any faceplate screws removed either: they come off from the inside once the unit is open.
+
+![Screws by type](../images/annotated/23-faceplate-screws-by-type.png)
+
+1. Unplug USB and all audio cables.
+2. Turn the unit face-up and remove the 6 red screws. Keep them together; they're the longest.
+3. Holding the unit together, turn it over and lift off the bottom plate.
 
 ## 2. Inside (bottom cover off)
 
@@ -57,7 +72,10 @@ The top board screws into the black plastic top housing, which sits under the al
 
 | Location | Count | Size / type | Notes |
 |---|---|---|---|
-| Top faceplate | 14 | ❓ | See photo 1 |
+| **Faceplate edges (remove to open)** | 6 | Long countersunk machine screws ❓ M-size and length | Release the bottom plate |
+| Faceplate top/bottom centre (leave in) | 4 | Medium countersunk machine screws ❓ size | Into nuts on the plastic top housing |
+| Faceplate centre (leave in) | 4 | Wide-thread self-tapping ❓ size | Straight into the plastic |
+| Unknown | 2 | Short countersunk machine screws ❓ | Location to confirm (photo 23) |
 | Back panel | ❓ | ❓ | |
 | Sides | ❓ | ❓ | |
 | Weight block | 4 | ❓ | Into plastic posts |
@@ -67,9 +85,9 @@ The top board screws into the black plastic top housing, which sits under the al
 | Audio board | ❓ | ❓ | |
 | TOP-HP / TOP-MIC boards | 2 (1 each) | ❓ | Large, with washer |
 | Jog wheel top dish | 4 per wheel | ❓ | Phillips pan-head, self-tapping |
-| **Through-screws with loose nuts** | 5 | ❓ | The nuts sit in **star-shaped bosses** in the plastic top housing (photos 20 and 21). The two bottom-centre faceplate screws thread into them. The nuts can fall out, so hold or tape them when you refit. |
+| **Loose hex nuts** | 3 found (the 2010 forum post mentions 5) ❓ | Hex nuts | The nuts sit in **star-shaped bosses** in the plastic top housing (photos 20 and 21). The centre faceplate machine screws thread into them. They can fall out, so hold or tape them when you refit. |
 
 ## Reassembly gotchas
 - **Jog sensors stand upright** from the top board and bend easily. Check each jog wheel's slotted drum passes cleanly between the IR LED and the receiver.
-- **The 5 loose nuts:** start each screw while holding its nut in place.
+- **Loose nuts:** start each screw while holding its nut in place.
 - **After reassembly**, if the LEDs blink and the computer doesn't detect the unit, reflash the firmware. See [troubleshooting](troubleshooting.md).

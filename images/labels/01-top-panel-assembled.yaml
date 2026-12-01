@@ -1,17 +1,15 @@
 image: 01-top-panel-assembled.jpg
-title: Top panel - 14 visible faceplate screws (Phillips)
+title: "Faceplate screws - only the 6 red ones come out to open the unit"
 labels:
-  - text: Faceplate screws, corners (4)
-    points: [[85, 85], [2112, 80], [70, 1388], [2135, 1378]]
-  - text: Faceplate screws, top centre (2)
-    points: [[785, 128], [1415, 128]]
-  - text: Faceplate screws, beside Balance knob (2)
-    points: [[975, 315], [1222, 315]]
-  - text: Faceplate screws, below pitch faders (2)
-    points: [[75, 800], [2123, 795]]
-  - text: Faceplate screws, beside channel faders (2)
-    points: [[735, 912], [1470, 910]]
-  - text: Faceplate screws, bottom centre (2)
-    points: [[797, 1467], [1415, 1462]]
+  - text: "REMOVE: 6 long countersunk machine screws around the left and right edges. These release the bottom (back) plate."
+    colour: "#ff2d55"
+    points: [[85, 85], [75, 800], [70, 1388], [2112, 80], [2123, 795], [2135, 1378]]
+  - text: "LEAVE IN: 4 medium countersunk machine screws (top and bottom centre). They thread into nuts on the black plastic top housing."
+    colour: "#00e5ff"
+    points: [[785, 128], [1415, 128], [797, 1467], [1415, 1462]]
+  - text: "LEAVE IN: 4 wide-thread self-tapping screws (centre), straight into the plastic"
+    colour: "#ffcc00"
+    points: [[975, 315], [1222, 315], [735, 912], [1470, 910]]
   - text: Crossfader slot (knob missing in this photo)
+    colour: "#7cff4f"
     box: [945, 1300, 1262, 1485]

@@ -1,0 +1,15 @@
+image: 23-faceplate-screws-by-type.png
+title: Faceplate screws sorted by type
+labels:
+  - text: "6 long countersunk machine screws - left/right edges (the only ones removed to open the unit)"
+    colour: "#ff2d55"
+    points: [[265, 395], [293, 425], [325, 428], [372, 460], [385, 410], [430, 457]]
+  - text: "4 medium countersunk machine screws - top/bottom centre, into nuts on the plastic housing"
+    colour: "#00e5ff"
+    points: [[628, 455], [660, 465], [722, 450], [752, 455]]
+  - text: "2 short countersunk machine screws - location to confirm"
+    colour: "#d36bff"
+    points: [[748, 282], [790, 312]]
+  - text: "3 hex nuts - which screws they belong to is still to confirm"
+    colour: "#7cff4f"
+    points: [[920, 475], [945, 507], [990, 512]]
