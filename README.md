@@ -26,6 +26,9 @@ Full procedure: [docs/crossfader-replacement.md](docs/crossfader-replacement.md)
 | [Parts catalogue](docs/parts-catalogue.md) | Every board and part identified so far, plus unknowns |
 | [Troubleshooting](docs/troubleshooting.md) | Jog wheels, flaky buttons, firmware reflash after reassembly |
 | [Photos and labels](docs/photos.md) | How the labelled photos are made, and how to add your own |
+| [Software](docs/software.md) | Drivers/firmware and a Mixxx mapping with LED feedback *(coming soon)* |
+
+**Tools you need:** Phillips screwdrivers (every screw is Phillips), a soldering iron with desoldering wick or a pump, a small pick and pliers for the jog wheel clips. **Parts:** Alps RS45112A400G for the crossfader; optionally the printed cap in [`cad/`](cad).
 
 ## Status
 

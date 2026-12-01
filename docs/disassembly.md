@@ -1,6 +1,10 @@
 # Disassembly
 
-**Tools:** Phillips screwdriver, small containers or bags for screws, phone camera. For crossfader or fader work you also need a soldering iron and desoldering tools.
+**Tools:**
+- **Phillips screwdrivers** in a couple of sizes. Every screw in the unit is Phillips.
+- **Soldering iron and desoldering tools** (wick or pump) for the crossfader or other faders.
+- **Small pick or thin flat screwdriver** to work the jog wheel retaining clips off their shafts, and **small pliers** to press them back on.
+- Small bags or a tray to keep each step's screws separate, and a phone camera.
 
 > **Bag the screws by location.** They're different sizes, and a long screw in the wrong hole can crack the plastic or the faceplate.
 
@@ -148,7 +152,9 @@ Once the main board, the top board and the jog wheels are all out, this is the i
 When reassembling, **refit the faceplate before the top board** (see the tip in step 7).
 
 ## Reassembly
-Reverse the steps: 9 → 1. Watch for the [gotchas](#reassembly-gotchas) below, and keep each screw type with its step (see the [screw map](#screw-map-)).
+Reverse the steps: 9 → 1.
+
+**Test before closing up:** with the main board and top board reconnected, plug in USB and check every fader, knob, button and LED, both jog wheels, and the audio in/outs in your DJ software. Then fit the bottom case. It's much easier to fix a missed connector before the last screws go in. Watch for the [gotchas](#reassembly-gotchas) below, and keep each screw type with its step (see the [screw map](#screw-map-)).
 
 ## Jog wheels (optional)
 
