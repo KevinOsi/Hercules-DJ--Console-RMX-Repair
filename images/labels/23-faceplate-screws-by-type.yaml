@@ -7,7 +7,7 @@ labels:
   - text: "4 medium countersunk machine screws - top/bottom centre, into nuts on the plastic housing"
     colour: "#00e5ff"
     points: [[628, 455], [660, 465], [722, 450], [752, 455]]
-  - text: "2 short countersunk machine screws - location to confirm"
+  - text: "Short countersunk machine screws (3 in total, 2 shown) - aluminium plate lip into the bottom case, step 2"
     colour: "#d36bff"
     points: [[748, 282], [790, 312]]
   - text: "3 hex nuts - which screws they belong to is still to confirm"

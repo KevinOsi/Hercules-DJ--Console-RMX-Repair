@@ -1,15 +1,21 @@
 image: 01-top-panel-assembled.jpg
-title: "Faceplate screws - only the 6 red ones come out to open the unit"
+title: "Step 1 - faceplate: only the 6 red screws come out"
 labels:
-  - text: "REMOVE: 6 long countersunk machine screws around the left and right edges. These release the bottom (back) plate."
+  - text: "REMOVE: 6 long countersunk machine screws around the left and right edges (step 1; steps 2-3 are on the underside and sides)"
     colour: "#ff2d55"
     points: [[85, 85], [75, 800], [70, 1388], [2112, 80], [2123, 795], [2135, 1378]]
+    ring: 30
+    offset: [0, 70]
   - text: "LEAVE IN: 4 medium countersunk machine screws (top and bottom centre). They thread into nuts on the black plastic top housing."
     colour: "#00e5ff"
     points: [[785, 128], [1415, 128], [797, 1467], [1415, 1462]]
+    ring: 30
+    offset: [0, 70]
   - text: "LEAVE IN: 4 wide-thread self-tapping screws (centre), straight into the plastic"
     colour: "#ffcc00"
     points: [[975, 315], [1222, 315], [735, 912], [1470, 910]]
+    ring: 30
+    offset: [0, 70]
   - text: Crossfader slot (knob missing in this photo)
     colour: "#7cff4f"
     box: [945, 1300, 1262, 1485]

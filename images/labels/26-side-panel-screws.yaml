@@ -1,0 +1,8 @@
+image: 26-side-panel-screws.png
+title: "Step 3 - 3 short black machine screws on each side (6 in total)"
+labels:
+  - text: "REMOVE: 3 short black machine screws per side. Then lift the black bottom case at the back; its tabs release at the front."
+    colour: "#ff2d55"
+    points: [[213, 205], [820, 185], [1712, 178]]
+    ring: 22
+    offset: [0, 60]

@@ -1,0 +1,18 @@
+image: 24-underside-edge-screws.png
+title: "Step 2 - underside: 3 short machine screws along the aluminium top plate's lip"
+labels:
+  - text: "REMOVE: 3 short countersunk machine screws through the aluminium plate's lip into the bottom case (shown backed out)"
+    colour: "#ff2d55"
+    points: [[138, 625], [690, 610], [1122, 605]]
+    ring: 22
+    offset: [0, -55]
+  - text: "REMOVE: 2 short self-tapping screws near the label (into plastic posts)"
+    colour: "#ffcc00"
+    points: [[521, 272], [810, 269]]
+    ring: 22
+    offset: [0, -55]
+  - text: "Feet on this edge removed to reach the screws"
+    colour: "#00e5ff"
+    points: [[290, 457], [1063, 450]]
+    ring: 22
+    offset: [0, -55]

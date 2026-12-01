@@ -1,0 +1,18 @@
+image: 25-underside-centre-screws.png
+title: "Step 2 - underside with the screws out"
+labels:
+  - text: "Holes for the 3 short machine screws in the aluminium plate's lip"
+    colour: "#ff2d55"
+    points: [[133, 797], [650, 810], [1178, 820]]
+    ring: 20
+    offset: [0, -55]
+  - text: "2 short self-tapping screws removed from beside the label (black, wide thread)"
+    colour: "#ffcc00"
+    points: [[505, 370], [797, 373]]
+    ring: 20
+    offset: [0, -55]
+  - text: "Foot positions on this edge"
+    colour: "#00e5ff"
+    points: [[275, 577], [1027, 590]]
+    ring: 20
+    offset: [0, -55]

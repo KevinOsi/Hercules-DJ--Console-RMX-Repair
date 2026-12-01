@@ -25,6 +25,8 @@ Label file format (coordinates are pixels in the ORIGINAL photo):
         at: [1520, 410]                 # optional: where the number marker goes
       - text: Faceplate screws (same group)
         points: [[85, 85], [2112, 80]]  # several markers, one legend number
+        ring: 22                        # optional: circle each point and put the number beside it
+        offset: [0, -60]                # optional: where the number goes relative to the point
 """
 import sys
 from pathlib import Path
@@ -102,8 +104,16 @@ def render(label_file):
             pts.append(tuple(lab["point"]))
         for p in lab.get("points", []):
             pts.append(tuple(p))
+        ring = lab.get("ring")
         for p in pts:
-            marker(draw, p, i, r, colour, f_mark)
+            if ring:
+                # circle the feature itself and put the number beside it, so nothing is hidden
+                rr = ring * scale
+                draw.ellipse([p[0] - rr, p[1] - rr, p[0] + rr, p[1] + rr], outline=colour, width=lw)
+                dx, dy = lab.get("offset", [-(rr + r), -(rr + r)])
+                marker(draw, (p[0] + dx * (1 if "offset" not in lab else scale), p[1] + dy * (1 if "offset" not in lab else scale)), i, r, colour, f_mark)
+            else:
+                marker(draw, p, i, r, colour, f_mark)
         legend.append((i, colour, lab["text"]))
 
     # legend panel underneath, so no part of the photo is covered by text

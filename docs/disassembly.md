@@ -5,7 +5,7 @@
 > **Bag the screws by location.** They're different sizes, and a long screw in the wrong hole can crack the plastic or the faceplate.
 
 ## Overview
-Only **6 screws** need to come out to open the unit (step 1). Everything else is released from the inside.
+To open the unit: **6 edge screws** on the faceplate, **3 + 2 screws** on the underside, and **3 black screws on each side**. The 8 centre faceplate screws stay in.
 
 ### Hercules' official procedure
 Hercules' own two-page guide (2010; the original PDF links are dead) says:
@@ -15,27 +15,45 @@ Hercules' own two-page guide (2010; the original PDF links are dead) says:
 
 Screenshots of those pages survive in the VirtualDJ forum thread [Opening a hercules RMX](https://www.virtualdj.com/forums/130379/General_Discussion/Opening_a_hercules_RMX.html).
 
-## 1. Remove the 6 edge screws (and only those)
+## Step 1: faceplate, remove the 6 edge screws (and only those)
 
 ![Faceplate screws](../images/annotated/01-top-panel-assembled.jpg)
 
-The faceplate has **14 screws**, but you only remove **6**:
+The faceplate has **14 screws**, but only **6** come out:
 
 | Colour | Screws | Action |
 |---|---|---|
-| 🔴 Red (1) | **6 long countersunk machine screws**: 3 down each edge (top corner, below the pitch fader, bottom corner) | **Remove.** These hold the bottom (back) plate on. |
+| 🔴 Red (1) | **6 long countersunk machine screws**: 3 down each edge (top corner, below the pitch fader, bottom corner) | **Remove** |
 | 🔵 Blue (2) | 4 medium countersunk machine screws, top and bottom centre | **Leave in.** They thread into nuts on the black plastic top housing. |
 | 🟡 Yellow (3) | 4 wide-thread self-tapping screws, centre (beside Balance and beside the channel faders) | **Leave in.** They go straight into the plastic. |
 
-The jog wheels don't need any faceplate screws removed either: they come off from the inside once the unit is open.
+The jog wheels don't need any faceplate screws removed: they come off from the inside once the unit is open.
+
+1. Unplug USB and all audio cables.
+2. Remove the 6 red screws and keep them together; they're the longest.
 
 ![Screws by type](../images/annotated/23-faceplate-screws-by-type.png)
 
-1. Unplug USB and all audio cables.
-2. Turn the unit face-up and remove the 6 red screws. Keep them together; they're the longest.
-3. Holding the unit together, turn it over and lift off the bottom plate.
+## Step 2: underside, 3 edge screws and 2 centre screws
 
-## 2. Inside (bottom cover off)
+Turn the unit over.
+
+![Underside, edge screws](../images/annotated/24-underside-edge-screws.png)
+
+1. **Remove the 2 feet** on the edge where the aluminium top plate wraps underneath. They're in the way of the screws.
+2. **Remove the 3 short countersunk machine screws** that go through the aluminium plate's lip into the black bottom case (red).
+3. **Remove the 2 short self-tapping screws** beside the "MADE IN CHINA" label (yellow). These are wide-thread screws into plastic posts, not machine screws.
+
+![Underside, screws out](../images/annotated/25-underside-centre-screws.png)
+
+## Step 3: sides, 3 black screws each, then lift the bottom case off
+
+![Side panel screws](../images/annotated/26-side-panel-screws.png)
+
+1. **Remove the 3 short black machine screws on each side** (6 in total).
+2. **Lift the black metal bottom case at the back.** The tabs at the front release as it comes up; don't pull it straight off.
+
+## Step 4: inside (bottom case off)
 
 ![Inside](../images/annotated/02-inside-bottom-view-with-weight-block.jpg)
 
@@ -48,7 +66,7 @@ The jog wheels don't need any faceplate screws removed either: they come off fro
 
 ![Weight block removed](../images/originals/03-inside-bottom-view-weight-block-removed.jpg)
 
-## 3. Top board out
+## Step 5: top board out
 
 ![Top board](../images/annotated/04-top-board-component-side.jpg)
 
@@ -56,10 +74,10 @@ The crossfader and all the other controls are on the top board (`DJ CONSOLE RMX-
 
 ![Top board, solder side](../images/originals/08-top-board-solder-side.jpg)
 
-## 4. Jog wheels (optional)
+## Jog wheels (optional)
 Each jog wheel comes apart further: **4 Phillips self-tapping screws** hold the top dish to the hub, and the rubber-coated cap sits on top. You only need to do this to refinish or replace the top surface. Refit carefully: the slotted drum must run cleanly between the upright optical sensors.
 
-## 5. Top board and top housing
+## Top board and top housing
 
 ![Top board in the top housing](../images/annotated/20-top-board-installed-in-top-housing.jpg)
 
@@ -72,10 +90,13 @@ The top board screws into the black plastic top housing, which sits under the al
 
 | Location | Count | Size / type | Notes |
 |---|---|---|---|
-| **Faceplate edges (remove to open)** | 6 | Long countersunk machine screws ❓ M-size and length | Release the bottom plate |
+| **Faceplate edges (remove)** | 6 | Long countersunk machine screws ❓ size and length | Step 1 |
 | Faceplate top/bottom centre (leave in) | 4 | Medium countersunk machine screws ❓ size | Into nuts on the plastic top housing |
 | Faceplate centre (leave in) | 4 | Wide-thread self-tapping ❓ size | Straight into the plastic |
-| Unknown | 2 | Short countersunk machine screws ❓ | Location to confirm (photo 23) |
+| **Underside, aluminium lip (remove)** | 3 | Short countersunk machine screws ❓ size | Into the bottom case. Remove the 2 feet on that edge first |
+| **Underside, centre (remove)** | 2 | Short black self-tapping | Into plastic posts, beside the label |
+| **Sides (remove)** | 6 (3 per side) | Short black machine screws ❓ size | Then lift the bottom case at the back |
+| Feet | 4 | ❓ | 2 removed in step 2 |
 | Back panel | ❓ | ❓ | |
 | Sides | ❓ | ❓ | |
 | Weight block | 4 | ❓ | Into plastic posts |
