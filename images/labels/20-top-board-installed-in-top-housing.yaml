@@ -1,0 +1,15 @@
+image: 20-top-board-installed-in-top-housing.jpg
+title: Top board screwed into the plastic top housing (solder side up)
+labels:
+  - text: "Top board screws: silver Phillips pan-head, self-tapping, 8.1 mm long (count 18 from this photo - verify)"
+    points: [[365, 107], [927, 97], [1342, 107], [1502, 435], [800, 604], [1150, 713], [356, 748], [1499, 757], [792, 1100], [1324, 1117], [1490, 1123], [337, 1443], [1137, 1506], [782, 1607], [1485, 1759], [321, 2107], [891, 2140], [1316, 2140]]
+  - text: Black plastic posts for the weight block (4)
+    points: [[592, 721], [813, 726], [575, 1474], [796, 1474]]
+  - text: Taller black posts (4) - main board mounting? to confirm
+    points: [[973, 816], [1156, 820], [968, 1396], [1150, 1399]]
+  - text: Brass hex nuts in star-shaped bosses (faceplate through-screws)
+    points: [[171, 771], [160, 1410]]
+  - text: Jog wheel hubs
+    points: [[564, 387], [536, 1803]]
+  - text: Ribbon to main board J1 CONTROLLER
+    point: [1089, 1980]

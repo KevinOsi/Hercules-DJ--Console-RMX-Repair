@@ -1,0 +1,13 @@
+image: 21-top-housing-keypads-and-nuts.jpg
+title: Plastic top housing from inside, top board removed
+labels:
+  - text: Silicone rubber keypads (7 pieces) - carbon pills press onto the gold PCB pads
+    points: [[600, 450], [1600, 450], [1135, 690], [385, 985], [1885, 985], [570, 1460], [1710, 1460]]
+  - text: Brass hex nuts in star-shaped bosses - the bottom-centre faceplate screws thread into these. They can fall out.
+    points: [[875, 1475], [1390, 1470]]
+  - text: Jog wheel bearing housings (threaded collars)
+    points: [[580, 1165], [1690, 1165]]
+  - text: Channel fader slots
+    points: [[930, 1150], [1140, 1150], [1350, 1150]]
+  - text: Crossfader slot
+    point: [1105, 1418]

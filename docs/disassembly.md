@@ -44,6 +44,15 @@ The crossfader and all the other controls are on the top board (`DJ CONSOLE RMX-
 ## 4. Jog wheels (optional)
 Each jog wheel comes apart further: **4 Phillips self-tapping screws** hold the top dish to the hub, and the rubber-coated cap sits on top. You only need to do this to refinish or replace the top surface. Refit carefully: the slotted drum must run cleanly between the upright optical sensors.
 
+## 5. Top board and top housing
+
+![Top board in the top housing](../images/annotated/20-top-board-installed-in-top-housing.jpg)
+
+The top board screws into the black plastic top housing, which sits under the aluminium faceplate. Under the board are the **silicone rubber keypads**, which just sit on locating pegs. Check they're seated flat before refitting the board, or buttons will feel mushy or stick down.
+
+![Top housing with keypads](../images/annotated/21-top-housing-keypads-and-nuts.jpg)
+![Top board screw, 8.1 mm](../images/originals/19-top-board-screw-8mm.jpg)
+
 ## Screw map ❓
 
 | Location | Count | Size / type | Notes |
@@ -53,11 +62,12 @@ Each jog wheel comes apart further: **4 Phillips self-tapping screws** hold the 
 | Sides | ❓ | ❓ | |
 | Weight block | 4 | ❓ | Into plastic posts |
 | Small daughterboards (left edge) | ❓ | ❓ | |
+| **Top board to plastic top housing** | about 18 (count from photo 20, verify) | **Phillips pan-head, self-tapping, 8.1 mm long**; diameter ❓ | Silver. See photo 20 |
 | Main board to base | ❓ | ❓ | |
 | Audio board | ❓ | ❓ | |
 | TOP-HP / TOP-MIC boards | 2 (1 each) | ❓ | Large, with washer |
 | Jog wheel top dish | 4 per wheel | ❓ | Phillips pan-head, self-tapping |
-| **Through-screws with loose nuts** | 5 | ❓ | The nuts can fall into the case. Hold or tape them when you refit. |
+| **Through-screws with loose nuts** | 5 | ❓ | The nuts sit in **star-shaped bosses** in the plastic top housing (photos 20 and 21). The two bottom-centre faceplate screws thread into them. The nuts can fall out, so hold or tape them when you refit. |
 
 ## Reassembly gotchas
 - **Jog sensors stand upright** from the top board and bend easily. Check each jog wheel's slotted drum passes cleanly between the IR LED and the receiver.
