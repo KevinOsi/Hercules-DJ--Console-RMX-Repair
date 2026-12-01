@@ -1,0 +1,8 @@
+image: 36-top-board-18-screws.png
+title: "Step 7 - top (controls) board: remove the 18 self-tapping screws (jog wheels can stay in place)"
+labels:
+  - text: "REMOVE: 18 silver pan-head self-tapping screws (8 mm). Leave the black plastic posts alone."
+    colour: "#ff2d55"
+    points: [[238, 88], [416, 93], [617, 97], [968, 97], [60, 178], [614, 186], [1173, 190], [392, 282], [830, 289], [52, 404], [1174, 420], [333, 474], [604, 477], [882, 484], [61, 710], [409, 717], [793, 725], [1151, 736]]
+    ring: 15
+    offset: [0, -38]

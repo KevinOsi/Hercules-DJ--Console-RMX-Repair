@@ -119,13 +119,30 @@ The main board and the rear jack panel come out together.
 
 ![Main board solder side](../images/originals/13-main-board-solder-side.jpg)
 
-## Step 7: top board out
+## Step 7: top (controls) board
 
-![Top board](../images/annotated/04-top-board-component-side.jpg)
+![Top board, 18 screws](../images/annotated/36-top-board-18-screws.png)
 
-The crossfader and all the other controls are on the top board (`DJ CONSOLE RMX-TOP`).
+1. **Remove the 18 silver pan-head self-tapping screws** (8 mm; red). Leave the black plastic posts alone.
+2. **Lift the board out.** The **jog wheels can stay in place**; you don't need to remove them for this.
+3. Underneath are the **silicone keypads**, sitting on pegs in the black plastic top housing.
 
-![Top board, solder side](../images/originals/08-top-board-solder-side.jpg)
+![Top housing with keypads](../images/annotated/21-top-housing-keypads-and-nuts.jpg)
+
+> 💡 **Leave the aluminium faceplate on the plastic housing.** Photo 21 shows it removed (it was taken off for cleaning), but with it in place everything stays aligned. If you do take it off, **refit it before reinstalling the board**: it's much easier.
+
+> When refitting the board, check the keypads are lying flat on their pegs, or buttons will feel mushy or stick down.
+
+![Top board, component side](../images/annotated/04-top-board-component-side.jpg)
+
+The crossfader and all the other controls are on this board (`DJ CONSOLE RMX-TOP`).
+
+## Step 8: replace the crossfader
+
+With the top board out, follow [crossfader-replacement.md](crossfader-replacement.md): desolder the old fader from the back of the board, snap in the **Alps RS45112A400G**, and solder it in.
+
+## Reassembly
+Reverse the steps: 8 → 1. Watch for the [gotchas](#reassembly-gotchas) below, and keep each screw type with its step (see the [screw map](#screw-map-)).
 
 ## Jog wheels
 
@@ -133,15 +150,6 @@ The crossfader and all the other controls are on the top board (`DJ CONSOLE RMX-
 
 ### Refinishing the jog wheel tops (optional)
 Each jog wheel comes apart further: **4 Phillips self-tapping screws** hold the top dish to the hub, and the rubber-coated cap sits on top. You only need to do this to refinish or replace the top surface. Refit carefully: the slotted drum must run cleanly between the upright optical sensors.
-
-## Top board and top housing
-
-![Top board in the top housing](../images/annotated/20-top-board-installed-in-top-housing.jpg)
-
-The top board screws into the black plastic top housing, which sits under the aluminium faceplate. Under the board are the **silicone rubber keypads**, which just sit on locating pegs. Check they're seated flat before refitting the board, or buttons will feel mushy or stick down.
-
-![Top housing with keypads](../images/annotated/21-top-housing-keypads-and-nuts.jpg)
-![Top board screw, 8.1 mm](../images/originals/19-top-board-screw-8mm.jpg)
 
 ## Screw map ❓
 
