@@ -1,0 +1,9 @@
+image: 27-side-screws-black-machine.png
+title: "Step 3 screws - 6 short black countersunk MACHINE screws (3 per side)"
+labels:
+  - text: "Left side (3)"
+    colour: "#ff2d55"
+    box: [305, 240, 470, 385]
+  - text: "Right side (3)"
+    colour: "#00e5ff"
+    box: [690, 325, 905, 430]

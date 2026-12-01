@@ -42,7 +42,7 @@ Turn the unit over.
 
 1. **Remove the 2 feet** on the edge where the aluminium top plate wraps underneath. They're in the way of the screws.
 2. **Remove the 3 short countersunk machine screws** that go through the aluminium plate's lip into the black bottom case (red).
-3. **Remove the 2 short self-tapping screws** beside the "MADE IN CHINA" label (yellow). These are wide-thread screws into plastic posts, not machine screws.
+3. **Remove the 2 short self-tapping screws** beside the "MADE IN CHINA" label (yellow). These are wide-thread screws into plastic posts, not machine screws. They look like the step 3 side screws, so bag them separately.
 
 ![Underside, screws out](../images/annotated/25-underside-centre-screws.png)
 
@@ -51,6 +51,10 @@ Turn the unit over.
 ![Side panel screws](../images/annotated/26-side-panel-screws.png)
 
 1. **Remove the 3 short black machine screws on each side** (6 in total).
+
+![Side screws](../images/annotated/27-side-screws-black-machine.png)
+
+> ⚠️ **Don't mix these up with the 2 centre underside screws from step 2.** They're a similar size and also black, but those are self-tapping (wide thread, into plastic) and these are machine screws (fine thread). A self-tapper forced into a machine-screw hole, or the reverse, will strip it. Bag them separately.
 2. **Lift the black metal bottom case at the back.** The tabs at the front release as it comes up; don't pull it straight off.
 
 ## Step 4: inside (bottom case off)
