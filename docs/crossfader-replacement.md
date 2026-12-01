@@ -35,10 +35,13 @@ The original crossfader is an **Alps RS45-series dual slide potentiometer**:
 ```
 Pin 3 (top left) is also used, as the other end of gang A's track.
 
-- Only one gang is used electrically. Measured on the old fader: pin 3 to pin 1 = 10.5 kΩ (full track), pin 3 to pin 2 = 4.7 kΩ at that slider position.
+- **Only one gang (track) is used electrically:** pin 3 (lone pin, top), pin 1 (2nd pin of the 4-pin column) and pin 2 (top pin of the 4-pin column, the wiper). The second gang's pins (1', 2', 3') are soldered in for strength but not used.
+- **What a good fader reads** (power off): pin 3 to pin 1 is a constant ~10 kΩ. Pin 3 to pin 2 (wiper) sweeps 0 → 10 kΩ as you slide, and pin 2 to pin 1 sweeps the opposite way, 10 kΩ → 0.
 - The two ø2 mm holes, about 32.5 mm apart, take the snap-in legs. Alps' drawing gives 55 mm between the two pin columns.
 
 ![Pin sketch](../images/originals/07-old-crossfader-pin-resistance-sketch.jpg)
+
+*This sketch was measured on the **original, failed fader**. It's useful for identifying the active pins, but the readings are **not a reference for a good part**: that fader was faulty. The replacement Alps RS45112A400G measured and worked correctly.*
 
 ## Procedure
 
