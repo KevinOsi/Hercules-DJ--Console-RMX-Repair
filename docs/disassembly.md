@@ -78,11 +78,25 @@ The black metal block in the middle is just a weight: it makes the console heavi
 
 ![Weight block removed](../images/originals/29-inside-weight-block-removed.png)
 
-## Step 5: front MIC and HEADPHONE jack boards
+## Step 5: MIC and HEADPHONE jack boards (front and top)
+
+### Front MIC and HEADPHONE boards
 
 1. **Unplug the 3-way cable** on each board (green, 3).
 2. **Remove 2 screws from each board** (green, 2). These are the common **8 mm pan-head self-tapping screws** used throughout the unit.
 3. Lift both boards out.
+
+### Top-panel MIC and HEADPHONE boards (TOP-MIC / TOP-HP)
+
+These small boards sit in the back corners and carry the top-panel 1/4" jacks and the B50K mic and headphone volume pots.
+
+![Top MIC and HP boards in place](../images/annotated/35-top-mic-hp-boards-in-place.png)
+
+1. **Remove 1 screw from each board** (yellow, 1). It's a similar size to the 8 mm self-tappers but has a **round head with an extended shoulder**, which holds the board in place. Keep these separate.
+2. ⚠️ **A loose plastic piece sits over each board.** It isn't shown in the photos and falls out once the board is free, so don't lose it.
+3. Slide each board out; they come out easily. The TOP-HP ribbon and the TOP-MIC 5-way cable go to the main board and can be unplugged there in step 6.
+
+![Top MIC and HP boards](../images/originals/15-top-mic-and-headphone-boards.jpg)
 
 ![The common 8 mm self-tapping screw](../images/originals/30-common-8mm-self-tapping-screw.png)
 ![Front jack boards removed](../images/originals/14-front-mic-and-headphone-boards.jpg)
@@ -148,7 +162,7 @@ The top board screws into the black plastic top housing, which sits under the al
 | Rear panel, outside | 4 | Black round-head | Step 6 |
 | Ground post | 1 nut | Hex nut | Holds the ground wire's ring lug. Step 6 |
 | **Top board to plastic top housing** | about 18 (count from photo 20, verify) | **Phillips pan-head, self-tapping, 8.1 mm long**; diameter ❓ | Silver. See photo 20 |
-| TOP-HP / TOP-MIC boards | 2 (1 each) | ❓ | Large, with washer |
+| TOP-HP / TOP-MIC boards | 2 (1 each) | Round-head self-tapping **with extended shoulder** | Step 5. A loose plastic piece over each board falls out |
 | Jog wheel top dish | 4 per wheel | ❓ | Phillips pan-head, self-tapping |
 | **Loose hex nuts** | 3 found (the 2010 forum post mentions 5) ❓ | Hex nuts | The nuts sit in **star-shaped bosses** in the plastic top housing (photos 20 and 21). The centre faceplate machine screws thread into them. They can fall out, so hold or tape them when you refit. |
 

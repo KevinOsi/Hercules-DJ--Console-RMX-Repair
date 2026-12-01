@@ -1,0 +1,13 @@
+image: 35-top-mic-hp-boards-in-place.png
+title: "Step 5 - top-panel HEADPHONE (left) and MIC (right) boards, circled in red"
+labels:
+  - text: "1 shouldered round-head self-tapping screw per board (the shoulder locates the board)"
+    colour: "#ffcc00"
+    points: [[175, 233], [1072, 218]]
+    ring: 16
+    offset: [0, 45]
+  - text: "TOP-HP ribbon and TOP-MIC 5-way cable to the main board"
+    colour: "#00e5ff"
+    points: [[245, 245], [1025, 240]]
+    ring: 18
+    offset: [0, -45]
