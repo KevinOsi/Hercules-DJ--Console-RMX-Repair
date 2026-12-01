@@ -29,13 +29,13 @@ All boards carry the PCB maker's UL mark `XH-101`, `94V-0`, `E222151`, date code
 | 6-pad unpopulated header | Bottom edge of the board, square pad = pin 1. Possibly an MCU programming header. | ❓ |
 | Channel volume faders ×3 | Marked **`835C-10KB`** (10 kΩ linear). Silkscreen `VOLUME_MAIN1/2` suggests dual-gang. | ❓ maker, travel |
 | Pitch faders ×2 | Vertical slide pots, centre detent | ❓ |
-| Rotary pots ×9 (Bass/Med/Treble ×2, Gain ×2, Balance, Cue Mix) | 9 mm-style PCB pot, threaded metal bushing, round metal shaft, teal body. Marked **`10 4B` / `84 2C`** (meaning unknown; measure the resistance). | ❓ maker, value, taper, detent |
+| Rotary pots ×9 (Bass/Med/Treble ×2, Gain ×2, Balance, Cue Mix) | **One part used for all 9 control pots:** 9 mm-style PCB pot, threaded metal bushing, round metal shaft, teal body, marked `10 4B` / `84 2C` | Marking recorded for reference |
 | Buttons | Conductive-rubber keypad on gold interdigitated pads | ✅ |
 | Button LEDs | SMD, beside each pad | ❓ |
 | Jog sensing ×2 | **Optical encoder:** a slotted drum on each jog wheel passes between an upright IR LED (LED1/LED2) and a receiver (OPT1/OPT2) | ✅ mechanism · ❓ part |
 | Ribbon to main board | About 8-way, to main board J1 "CONTROLLER" | ✅ |
 
-![Rotary pot marking](../images/originals/09-top-board-rotary-pot-marking.jpg)
+![Rotary pot (all 9 control pots are this part)](../images/originals/09-top-board-rotary-pot-marking.jpg)
 
 ---
 
