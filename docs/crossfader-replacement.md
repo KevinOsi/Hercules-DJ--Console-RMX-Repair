@@ -51,4 +51,4 @@ Pin 3 (top left) is also used, as the other end of gang A's track.
 6. Reassemble. If it comes back with blinking LEDs and isn't recognized, see [troubleshooting.md](troubleshooting.md#blinking-leds-or-not-recognized-after-reassembly).
 
 ## Knob
-The stock knob may not sit right on the taller 20 mm lever. A 3D-printed knob needs a slot about **4.1 × 1.3 mm** (the lever is 4.0 × 1.2 mm), deep enough to set the height you want. ❓ An STL will go in [`cad/`](../cad).
+The stock knob may not sit right on the taller 20 mm lever. A printable cap is in [`cad/`](../cad): it matches the original 22.8 × 12 mm footprint, with a deeper slot for the 20 mm lever.
