@@ -13,6 +13,8 @@ The RMX has **six boards**:
 | FRONT-HEADPHONE | `(FRONT-HEADPHONE)` ©2007 | Front-edge headphone jack |
 | FRONT-MIC | `(FRONT-MIC)` ©2008, `MIC-IN J1` | Front-edge mic jack |
 
+**Fader markings:** the original crossfader is marked **ALPS** on its side and **`839C`**; the channel faders say `835C` and the pitch faders `838C`. These look like Alps date/lot codes (possibly 2008, weeks 35/38/39, matching the ©2008 boards) rather than part numbers, so searching for them finds nothing. ❓ Unconfirmed.
+
 All boards carry the PCB maker's UL mark `XH-101`, `94V-0`, `E222151`, date code `1309` ❓ (the year/week format isn't confirmed).
 
 ---
@@ -27,8 +29,8 @@ All boards carry the PCB maker's UL mark `XH-101`, `94V-0`, `E222151`, date code
 | Controller MCU | **Etoms ET44M210Q**, 100-pin QFP, date code 0849, with crystal | ✅ marking · ❓ datasheet |
 | TP1 / TP2 | Test points beside the MCU | ❓ |
 | 6-pad unpopulated header | Bottom edge of the board, square pad = pin 1. Possibly an MCU programming header. | ❓ |
-| Channel volume faders ×3 | Marked **`835C-10KB`** (10 kΩ linear). Silkscreen `VOLUME_MAIN1/2` suggests dual-gang. | ❓ maker, travel |
-| Pitch faders ×2 | Vertical slide pots, centre detent | ❓ |
+| Channel volume faders ×3 | Marked **`835C-10KB`** (10 kΩ linear). Silkscreen `VOLUME_MAIN1/2` suggests dual-gang. Probably Alps, like the crossfader. | ❓ maker, travel |
+| Pitch faders ×2 | Vertical slide pots marked **`838C-10K`**, with a **centre detent** | ❓ maker, travel |
 | Rotary pots ×9 (Bass/Med/Treble ×2, Gain ×2, Balance, Cue Mix) | **One part used for all 9 control pots:** 9 mm-style PCB pot, threaded metal bushing, round metal shaft, teal body, marked `10 4B` / `84 2C` | Marking recorded for reference |
 | Buttons | Conductive-rubber keypad on gold interdigitated pads | ✅ |
 | Button LEDs | SMD, beside each pad | ❓ |

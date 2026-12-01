@@ -23,6 +23,20 @@ The original crossfader is an **Alps RS45-series dual slide potentiometer**:
 - **Closest exact match:** `RS45112A6A05` has the same 15 mm lever height as the original, but had a long lead time when this was written.
 - **Not recommended:** generic 60 mm Amazon faders. They seem to have a 3 + 3 pin layout and no snap-in plate.
 
+### Other options looked at
+
+| Part | Verdict |
+|---|---|
+| Alps **RS45111A900F** | Single gang, metal lever and mounting plate, but only a **10 mm** lever: too short for the faceplate slot. |
+| Alps **RS451111B010** | Single gang with a plastic lever and **no** mounting plate. Not a drop-in. |
+| Generic "ALPS RS45112" (eBay/AliExpress) | Often the version without the plate, and fakes are common. Only buy listings that say **A400G**. |
+| Pioneer **DCV1023** | A DJ-grade 45 mm B10K 3-pin crossfader. Works electrically, but it's not a drop-in: wire its 3 pins to pins 3, 1 and 2 and fix it down yourself. |
+| Generic 45 mm B10K slide pots (e.g. uxcell, 60 × 9 mm dual, 15 mm lever) | Work electrically if the pins are wired to the right pads. Check pin layout and mounting before buying. |
+
+**Why a basic carbon fader is fine here:** the RMX crossfader carries no audio. It's read by the controller and sent as MIDI, so wear shows up as a jumpy reading rather than crackle in the sound.
+
+**Temporary fix if the lever snaps but the fader still works:** rebuild the stem with 2-part epoxy and a piece of styrene or a cut-down fader stem. Roughen the stub first and let it cure fully. It will probably break again eventually, so treat it as a stopgap.
+
 ## Footprint and pinout
 
 ![Crossfader footprint](../images/originals/05-crossfader-footprint-and-old-fader.jpg)
